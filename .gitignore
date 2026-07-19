@@ -3,3 +3,14 @@ node_modules
 out
 .DS_Store
 *.log
+*.tsbuildinfo
+
+# Local design and development tooling
+.claude/
+.devcontainer/
+.qodo/
+.vscode/
+
+# Non-Next.js source material
+Mandate execution layer/
+feedback*.txt
