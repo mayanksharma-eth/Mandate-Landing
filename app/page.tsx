@@ -3,7 +3,7 @@ import path from "node:path";
 import Script from "next/script";
 import Fx from "./fx";
 
-const sourcePath = path.join(process.cwd(), "Mandate execution layer", "index.html");
+const sourcePath = path.join(process.cwd(), "app", "landing.html");
 
 function getLegacyPage() {
   const source = fs.readFileSync(sourcePath, "utf8");
