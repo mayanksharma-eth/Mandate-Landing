@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import Providers from "./providers";
 
 export const metadata: Metadata = {
-  title: "Mandate — the execution layer",
-  description: "The non-custodial execution layer for on-chain capital.",
+  title: "Mandate — Base Sepolia alpha",
+  description:
+    "Experimental Base Sepolia alpha: sign an EIP-712 limit intent, Mandate relays settlement. Testnet assets only.",
   icons: { icon: "/logo.png" },
 };
 
@@ -23,7 +25,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@400;500&display=swap"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <Providers>{children}</Providers>
+      </body>
     </html>
   );
 }

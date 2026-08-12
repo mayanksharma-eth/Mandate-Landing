@@ -6,20 +6,25 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts"
   },
   "dependencies": {
+    "@tanstack/react-query": "^5.101.4",
     "@types/three": "^0.185.1",
+    "@walletconnect/ethereum-provider": "^2.23.10",
     "framer-motion": "^12.42.2",
     "next": "^15.4.2",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "three": "^0.185.1"
+    "three": "^0.185.1",
+    "viem": "^2.55.13",
+    "wagmi": "^3.7.6"
   },
   "devDependencies": {
     "@types/node": "^22.15.0",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
-    "typescript": "^5.8.3"
+    "typescript": "^5.9.3"
   }
 }

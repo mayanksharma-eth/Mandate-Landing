@@ -5,6 +5,10 @@ out
 *.log
 *.tsbuildinfo
 
+# Local environment files (.env.example is the tracked template)
+.env
+.env*.local
+
 # Local design and development tooling
 .claude/
 .devcontainer/

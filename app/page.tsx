@@ -1,9 +1,20 @@
 import fs from "node:fs";
 import path from "node:path";
 import Script from "next/script";
+import type { ReactNode } from "react";
 import Fx from "./fx";
+import TradePanel from "./trade";
+import AccessForm from "./access";
 
 const sourcePath = path.join(process.cwd(), "app", "landing.html");
+
+/* React islands are spliced into the legacy markup at top-level
+   <!--MANDATE_SLOT:name--> comments, so each HTML fragment stays a balanced
+   document fragment. */
+const SLOTS: Record<string, ReactNode> = {
+  trade: <TradePanel />,
+  access: <AccessForm />,
+};
 
 function getLegacyPage() {
   const source = fs.readFileSync(sourcePath, "utf8");
@@ -26,10 +37,21 @@ export default function Home() {
     .nav-brand .logo-mark img{position:absolute;width:112px;height:auto;max-width:none;left:50%;top:50%;transform:translate(-50%,-50%);display:block}
   `;
 
+  // odd indices are slot names, even indices are HTML fragments
+  const parts = page.html.split(/<!--MANDATE_SLOT:(\w+)-->/);
+
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: page.css + logoCss }} />
-      <main dangerouslySetInnerHTML={{ __html: page.html }} />
+      <main>
+        {parts.map((part, i) =>
+          i % 2 === 1 ? (
+            <div key={i}>{SLOTS[part] ?? null}</div>
+          ) : (
+            <div key={i} dangerouslySetInnerHTML={{ __html: part }} />
+          ),
+        )}
+      </main>
       <Fx />
       <Script id="mandate-interactions" strategy="afterInteractive">
         {page.script}
