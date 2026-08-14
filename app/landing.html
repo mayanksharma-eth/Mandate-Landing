@@ -191,19 +191,6 @@ a{color:var(--ink);text-decoration:none}
 .cf-c{bottom:20%;left:-4%;transform:translateZ(80px)} .cf-c.show{transform:translateZ(80px)}
 @media (max-width:1120px){.chip-f{transform:none!important;position:absolute}}
 
-/* ── stats strip ── */
-.stats{padding:clamp(40px,5vw,64px) 0 clamp(48px,6vw,72px)}
-.stats .lead{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--dim);text-align:center;margin:0 0 clamp(28px,4vw,44px)}
-.stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--line);
-  border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.stat{background:var(--paper);padding:26px 26px}
-.stat-num{font-family:var(--font-sans);font-weight:500;font-size:clamp(30px,3.2vw,44px);line-height:1;
-  color:var(--ink);letter-spacing:-.03em}
-.stat-num .u{font-family:var(--font-serif);font-style:italic;font-size:.52em;color:var(--acc);margin-left:4px}
-.stat-label{font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);margin-top:14px}
-@media (max-width:720px){.stats .grid{grid-template-columns:1fr 1fr}}
-
 /* ── section ── */
 .section{padding:clamp(60px,7.5vw,120px) 0;position:relative;z-index:1}
 .sec-head{max-width:820px}
@@ -315,27 +302,7 @@ a{color:var(--ink);text-decoration:none}
 .mrow.rej .mv{color:var(--fail)}.mrow.rej .mv::before{content:"✕ "}
 @media (max-width:840px){.trust{grid-template-columns:1fr}}
 
-/* proof */
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:52px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.metric{background:var(--paper);padding:28px 26px}
-.metric .mn{font-family:var(--font-sans);font-weight:500;font-size:clamp(28px,3vw,42px);color:var(--ink);letter-spacing:-.03em;line-height:1}
-.metric .mn .u{font-family:var(--font-serif);font-style:italic;font-size:.5em;color:var(--acc);margin-left:4px}
-.metric .ml{font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--dim);margin-top:12px}
-@media (max-width:720px){.metrics{grid-template-columns:1fr 1fr}.thesis{grid-template-columns:1fr}}
-.ledger{margin-top:36px;border:1px solid rgba(255,255,255,.09);border-radius:16px;overflow:hidden;background:linear-gradient(180deg,var(--ink-1),var(--ink-0));color:var(--ink-ink);box-shadow:var(--shadow-card)}
-.ledger-head,.ledger-row{display:grid;grid-template-columns:96px 1.4fr 1fr 1fr .9fr 96px;gap:16px;align-items:center;padding:13px 22px;font-family:var(--font-mono);font-size:12px}
-.ledger-head{border-bottom:1px solid var(--ink-line);color:var(--ink-mut);font-size:10px;letter-spacing:.08em;text-transform:uppercase}
-.ledger-body{position:relative;height:308px;overflow:hidden}
-.ledger-row{border-bottom:1px solid var(--ink-line);color:var(--ink-ink)}
-.ledger-row .hash{color:var(--ink-mut)}
-.ledger-row .st{display:inline-flex;align-items:center;gap:7px;justify-content:flex-end}
-.ledger-row .st.settled{color:var(--ink-mut)}
-.ledger-row .st.settled::before{content:"";width:7px;height:7px;border-radius:2px;background:var(--ink-mut)}
-.ledger-row .st.protected{color:var(--mint)}
-.ledger-row .st.protected::before{content:"";width:7px;height:7px;border-radius:2px;background:var(--mint);box-shadow:0 0 8px rgba(127,216,166,.8)}
-.ledger-row.enter{animation:rowin .5s ease}
-@keyframes rowin{from{opacity:0;transform:translateY(-14px);background:rgba(47,162,104,.08)}to{opacity:1;transform:none}}
-@media (max-width:860px){.ledger-head,.ledger-row{grid-template-columns:80px 1.3fr 1fr 80px;font-size:11px}.ledger .col-venue,.ledger .col-block{display:none}}
+@media (max-width:720px){.thesis{grid-template-columns:1fr}}
 
 /* close */
 .close{position:relative;margin-top:clamp(64px,8vw,120px);overflow:hidden;border-top:1px solid var(--line);
@@ -405,9 +372,6 @@ footer .fl span:hover{color:var(--mut);cursor:pointer}
 /* film grain + 1px inner light-line on the dark glass */
 .sim-run{background:var(--grain) repeat,linear-gradient(180deg,var(--ink-1),var(--ink-0));box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
 .mandate{background:var(--grain) repeat,linear-gradient(155deg,#1a201c,#0a0d0b);box-shadow:var(--shadow-card),inset 0 1px 0 rgba(255,255,255,.09)}
-.ledger{background:var(--grain) repeat,linear-gradient(180deg,var(--ink-1),var(--ink-0));box-shadow:var(--shadow-card),inset 0 1px 0 rgba(255,255,255,.08)}
-/* tabular animated numbers */
-.stat-num,.metric .mn{font-feature-settings:"tnum" 1;font-variant-numeric:tabular-nums}
 /* alternating mask-wipe reveals */
 .reveal{opacity:0;transform:translateY(18px);clip-path:inset(0 88% 0 0);
   transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),clip-path .9s cubic-bezier(.2,.7,.2,1)}
@@ -453,7 +417,7 @@ body{transition:background-color .45s,color .45s}
 .hero-copy>*:nth-child(6){animation-delay:.4s}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @supports (animation-timeline: view()){
-  .sim,.ledger,.trust>*,.stats .grid,.metrics{animation:grow linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+  .sim,.trust>*{animation:grow linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
   @keyframes grow{from{transform:scale(.94)}to{transform:scale(1)}}
 }
 /* ═══ custom cursor ═══ */
@@ -475,7 +439,7 @@ body{transition:background-color .45s,color .45s}
   .rail-step.on .rn{animation:none}
   .hero-sticky::after{display:none}
   .hero-copy>*{animation:none}
-  .sim,.ledger,.trust>*,.stats .grid,.metrics{animation:none}
+  .sim,.trust>*{animation:none}
 }
 
 /* mobile hero fallback */
@@ -497,7 +461,6 @@ body{transition:background-color .45s,color .45s}
     <a class="lnk" href="#product">How it works</a>
     <a class="lnk" href="#execute">Execute</a>
     <a class="lnk" href="#architecture">Architecture</a>
-    <a class="lnk" href="#proof">Proof</a>
   </div>
   <span class="tag-live"><span class="d"></span>Live · mainnet</span>
   <button class="theme-btn" id="theme-btn" aria-label="Toggle dark mode" type="button">
@@ -618,21 +581,6 @@ body{transition:background-color .45s,color .45s}
     </div>
   </div>
 </section>
-
-<div class="wrap">
-  <!-- ═══ STATS ═══ -->
-  <section class="stats reveal">
-    <p class="lead">Built for individuals, teams, and institutions moving serious capital on-chain</p>
-    <div class="grid">
-      <div class="stat"><div class="stat-num"><span data-count="4.2" data-dec="1" data-pre="$">$4.2</span><span class="u">B</span></div><div class="stat-label">Intent value settled</div></div>
-      <div class="stat"><div class="stat-num"><span data-count="240">240</span><span class="u">ms</span></div><div class="stat-label">Median simulate-to-route</div></div>
-      <div class="stat"><div class="stat-num">$0</div><div class="stat-label">Custody taken, by design</div></div>
-      <div class="stat"><div class="stat-num"><span data-count="99.98" data-dec="2">99.98</span><span class="u">%</span></div><div class="stat-label">Settled within constraints</div></div>
-    </div>
-  </section>
-</div>
-
-<hr class="rule" />
 
 <div class="wrap">
   <!-- ═══ THESIS ═══ -->
@@ -797,29 +745,6 @@ body{transition:background-color .45s,color .45s}
 </div>
 
 <hr class="rule" />
-
-<div class="wrap">
-  <!-- ═══ PROOF ═══ -->
-  <section class="section reveal" id="proof">
-    <div class="sec-head">
-      <span class="kicker">Proof, not marketing</span>
-      <h2 class="sec-title">Every execution leaves a <em>receipt</em>. Here they are, live.</h2>
-      <p class="sec-lede">Mandate's value is legible in the ledger. Settlements stream in as they land — each one simulated first, verified against its mandate, and routed through private orderflow.</p>
-    </div>
-    <div class="metrics">
-      <div class="metric"><div class="mn"><span data-count="1284551">1,284,551</span></div><div class="ml">Intents settled</div></div>
-      <div class="metric"><div class="mn"><span data-count="4.2" data-dec="1" data-pre="$">$4.2</span><span class="u">B</span></div><div class="ml">Value routed</div></div>
-      <div class="metric"><div class="mn"><span data-count="38.4" data-dec="1" data-pre="$">$38.4</span><span class="u">M</span></div><div class="ml">MEV returned to users</div></div>
-      <div class="metric"><div class="mn"><span data-count="1.1" data-dec="1">1.1</span><span class="u">blk</span></div><div class="ml">Median settlement</div></div>
-    </div>
-    <div class="ledger">
-      <div class="ledger-head">
-        <span>Time</span><span>Intent</span><span class="col-venue">Venue</span><span>Value</span><span class="col-block">Block</span><span style="text-align:right">Status</span>
-      </div>
-      <div class="ledger-body" id="ledger-body"></div>
-    </div>
-  </section>
-</div>
 
 <!-- ═══ CLOSE ═══ -->
 <section class="close" id="access">
@@ -1069,50 +994,10 @@ body{transition:background-color .45s,color .45s}
   runBtn&&runBtn.addEventListener('click',run);
 })();
 
-/* ═══ LIVE LEDGER ═══ */
-(()=>{
-  const body=document.getElementById('ledger-body');if(!body)return;
-  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const actions=['Rebalance ETH/BTC','Swap USDC→ETH','Deploy → Aave','Trim ETH exposure','Rotate stables','Hedge via Curve','Add LP · Uniswap','Unwind position','Buy WBTC','Ladder USDT'];
-  const venues=['Uniswap v3','Curve','Balancer','1inch','Uniswap v3','Curve'];
-  const hex=n=>Array.from({length:n},()=>'0123456789abcdef'[Math.floor(Math.random()*16)]).join('');
-  let block=21384902;
-  function makeRow(anim){
-    block+=Math.floor(1+Math.random()*3);
-    const prot=Math.random()<0.34,val=(Math.random()*4.6+0.05),t=new Date();
-    const r=document.createElement('div');r.className='ledger-row'+(anim?' enter':'');
-    r.innerHTML='<span>'+t.toTimeString().slice(0,8)+'</span>'+
-      '<span>'+actions[Math.floor(Math.random()*actions.length)]+' <span class="hash">·0x'+hex(4)+'</span></span>'+
-      '<span class="col-venue">'+venues[Math.floor(Math.random()*venues.length)]+'</span>'+
-      '<span>$'+(val<1?(val*1000).toFixed(0)+'k':val.toFixed(2)+'M')+'</span>'+
-      '<span class="col-block">'+block.toLocaleString()+'</span>'+
-      '<span class="st '+(prot?'protected':'settled')+'">'+(prot?'MEV-protd':'Settled')+'</span>';
-    return r;
-  }
-  for(let i=0;i<7;i++)body.appendChild(makeRow(false));
-  if(!reduce)setInterval(()=>{body.insertBefore(makeRow(true),body.firstChild);while(body.children.length>8)body.removeChild(body.lastChild);},2200);
-})();
-
 /* ═══ access form ═══ */
 (()=>{const f=document.getElementById('access-form');
   f&&f.addEventListener('submit',e=>{e.preventDefault();const b=f.querySelector('button');b.textContent='Request received ✓';b.style.pointerEvents='none';});})();
 
-/* ═══ tabular count-ups — every [data-count] number ═══ */
-(()=>{
-  const els=document.querySelectorAll('[data-count]');if(!els.length)return;
-  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const io=new IntersectionObserver(es=>{es.forEach(e=>{
-    if(!e.isIntersecting)return;io.unobserve(e.target);
-    const el=e.target,t=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),pre=el.dataset.pre||'';
-    const fmt=v=>pre+(dec?v.toFixed(dec):Math.floor(v).toLocaleString());
-    if(reduce){el.textContent=fmt(t);return}
-    const t0=performance.now(),dur=1400;
-    (function step(now){const p=Math.min((now-t0)/dur,1),ez=1-Math.pow(1-p,3);
-      el.textContent=fmt(t*ez);
-      if(p<1)requestAnimationFrame(step);else el.textContent=fmt(t);})(t0);
-  })},{threshold:.5});
-  els.forEach(el=>io.observe(el));
-})();
 </script>
 </body>
 </html>
