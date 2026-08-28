@@ -537,25 +537,31 @@ body{transition:background-color .45s,color .45s}
         <div class="chip-f chip-persist">
           <div class="cv"><span class="d"></span>Mandate · execution engine</div>
         </div>
+        <div class="chip-f cf-b" data-stage="0">
+          <div class="cl">Intent</div><div class="cv">"Rebalance ETH / BTC / USDC"</div>
+        </div>
         <div class="chip-f cf-a" data-stage="1">
-          <div class="cl">Simulation</div><div class="cv"><span class="num">1,284</span> paths · <span class="num">240ms</span></div>
+          <div class="cl">AI agent</div><div class="cv">Plan drafted · 3 steps</div>
         </div>
         <div class="chip-f cf-a" data-stage="2">
-          <div class="cl">Constraint check</div><div class="cv"><span class="num">0.08%</span> ≤ 0.30% <span class="ck">✓</span></div>
+          <div class="cl">Policy engine</div><div class="cv"><span class="num">0.08%</span> ≤ 0.30% <span class="ck">✓</span></div>
         </div>
         <div class="chip-f cf-a" data-stage="3">
-          <div class="cl">Routing</div><div class="cv">Private relay <span class="ck">·</span> no mempool</div>
+          <div class="cl">Solver</div><div class="cv">Optimal path found</div>
         </div>
-        <div class="chip-f cf-b" data-stage="0">
-          <div class="cl">Authorization</div><div class="cv"><span class="num">EIP-712</span> signed <span class="ck">✓</span></div>
-        </div>
-        <div class="chip-f cf-b" data-stage="4">
-          <div class="cl">Settlement</div><div class="cv">Block <span class="num">21,384,921</span></div>
+        <div class="chip-f cf-a" data-stage="4">
+          <div class="cl">Simulation</div><div class="cv"><span class="num">1,284</span> paths · <span class="num">240ms</span></div>
         </div>
         <div class="chip-f cf-b" data-stage="5">
-          <div class="cl">MEV returned</div><div class="cv"><span class="num">$4,213</span> to you <span class="ck">✓</span></div>
+          <div class="cl">Authorization</div><div class="cv"><span class="num">EIP-712</span> signed <span class="ck">✓</span></div>
         </div>
-        <div class="chip-f cf-c" data-stage="5">
+        <div class="chip-f cf-a" data-stage="6">
+          <div class="cl">Relay</div><div class="cv">Private relay <span class="ck">·</span> no mempool</div>
+        </div>
+        <div class="chip-f cf-b" data-stage="7">
+          <div class="cl">Settlement</div><div class="cv">Block <span class="num">21,384,921</span></div>
+        </div>
+        <div class="chip-f cf-c" data-stage="8">
           <div class="cl">Receipt</div><div class="cv">Verified <span class="ck">✓</span></div>
         </div>
 
@@ -570,32 +576,47 @@ body{transition:background-color .45s,color .45s}
             <div class="face" data-f="0">
               <div class="lead">Intent · #M-4471</div>
               <div class="big">Rebalance ETH / BTC / USDC</div>
-              <div class="row"><span class="ck">✓</span> Signed · EIP-712 · off-chain</div>
+              <div class="row">"in plain language, no forms"</div>
             </div>
             <div class="face" data-f="1">
-              <div class="lead">Simulating</div>
-              <div class="bars"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:48%"></i><i style="height:76%"></i><i style="height:62%"></i><i style="height:84%"></i><i style="height:52%"></i><i style="height:68%"></i></div>
-              <div class="big">1,284 paths</div>
-              <div class="row">Forked mainnet state · 240ms</div>
+              <div class="lead">AI agent · interpreting</div>
+              <div class="big">Plan drafted · 3 legs</div>
+              <div class="row">Target: 40% ETH · 30% BTC · 30% USDC</div>
             </div>
             <div class="face" data-f="2">
-              <div class="lead">Verify · constraints</div>
+              <div class="lead">Policy engine · validate</div>
               <div class="row"><span class="ck">✓</span> Slippage 0.08% ≤ 0.30%</div>
               <div class="row"><span class="ck">✓</span> Venues: Uniswap v3, Curve</div>
               <div class="row"><span class="x">✕</span> Balancer @ 0.7% — out of mandate</div>
             </div>
             <div class="face" data-f="3">
-              <div class="lead">Routing · MEV-protected</div>
+              <div class="lead">Solver · routing</div>
               <div class="split"><span class="s"><i style="width:64%"></i></span><span class="s"><i style="width:36%"></i></span></div>
               <div class="big">Uniswap 64% · Curve 36%</div>
-              <div class="row">Private relay · no mempool</div>
+              <div class="row">Optimal path within bounds</div>
             </div>
             <div class="face" data-f="4">
+              <div class="lead">Simulating</div>
+              <div class="bars"><i style="height:40%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:48%"></i><i style="height:76%"></i><i style="height:62%"></i><i style="height:84%"></i><i style="height:52%"></i><i style="height:68%"></i></div>
+              <div class="big">1,284 paths</div>
+              <div class="row">Forked mainnet state · 240ms</div>
+            </div>
+            <div class="face" data-f="5">
+              <div class="lead">Review &amp; sign</div>
+              <div class="big">Proven outcome ready</div>
+              <div class="row"><span class="ck">✓</span> EIP-712 · scoped authorization</div>
+            </div>
+            <div class="face" data-f="6">
+              <div class="lead">Routing · MEV-protected</div>
+              <div class="big">Private relay</div>
+              <div class="row">No mempool exposure</div>
+            </div>
+            <div class="face" data-f="7">
               <div class="lead">Settling</div>
               <div class="big">Atomic bundle</div>
               <div class="row">→ Block 21,384,921 · 1 block</div>
             </div>
-            <div class="face" data-f="5">
+            <div class="face" data-f="8">
               <div class="lead">Receipt · verified</div>
               <div class="big" style="color:var(--mint)">Settled ✓</div>
               <div class="card-num">0x7f3a … 9e0b</div>
@@ -606,12 +627,15 @@ body{transition:background-color .45s,color .45s}
 
         <!-- progress rail -->
         <div class="rail" id="rail">
-          <div class="rail-step" data-s="0"><span>Intent</span><span class="rn">01</span></div>
-          <div class="rail-step" data-s="1"><span>Simulate</span><span class="rn">02</span></div>
-          <div class="rail-step" data-s="2"><span>Verify</span><span class="rn">03</span></div>
+          <div class="rail-step" data-s="0"><span>Describe</span><span class="rn">01</span></div>
+          <div class="rail-step" data-s="1"><span>Interpret</span><span class="rn">02</span></div>
+          <div class="rail-step" data-s="2"><span>Validate</span><span class="rn">03</span></div>
           <div class="rail-step" data-s="3"><span>Route</span><span class="rn">04</span></div>
-          <div class="rail-step" data-s="4"><span>Settle</span><span class="rn">05</span></div>
-          <div class="rail-step" data-s="5"><span>Receipt</span><span class="rn">06</span></div>
+          <div class="rail-step" data-s="4"><span>Simulate</span><span class="rn">05</span></div>
+          <div class="rail-step" data-s="5"><span>Sign</span><span class="rn">06</span></div>
+          <div class="rail-step" data-s="6"><span>Relay</span><span class="rn">07</span></div>
+          <div class="rail-step" data-s="7"><span>Settle</span><span class="rn">08</span></div>
+          <div class="rail-step" data-s="8"><span>Receipt</span><span class="rn">09</span></div>
         </div>
 
       </div>
@@ -639,17 +663,17 @@ body{transition:background-color .45s,color .45s}
   <section class="section reveal" id="thesis">
     <div class="sec-head">
       <span class="kicker">The thesis</span>
-      <h2 class="sec-title">AI assistants are becoming a <em>commodity</em>. Execution is the <em>moat</em>.</h2>
-      <p class="sec-lede">Every wallet will ship a chat interface within a year. Almost none of them can safely move capital on your behalf. Deciding is cheap — executing a decision, simulated and constrained and protected and proven, is the hard, valuable, defensible part.</p>
+      <h2 class="sec-title">Any AI agent can <em>propose</em>. Only Mandate can safely <em>execute</em>.</h2>
+      <p class="sec-lede">Every wallet will ship an agent that can plan a trade within the year. Almost none of them can be trusted to move capital — because planning is cheap, and execution, simulated and constrained and protected and proven, is the hard, valuable, defensible part.</p>
     </div>
     <div class="thesis">
       <div>
-        <p class="sec-lede" style="margin-top:0">Mandate is not another copilot and not another tracker. It is the layer between a decision and the chain: the part that has to be right every single time, because it moves real money under real constraints.</p>
+        <p class="sec-lede" style="margin-top:0">Mandate is not the agent that decides. It's the layer between a plan and the chain: the boundary an agent can propose into but never step outside of, because it moves real money under real constraints.</p>
       </div>
       <div class="thesis-list">
-        <div class="thesis-row"><span class="k">Commodity</span><span class="v">Generating a suggestion, a portfolio, a chat reply</span></div>
-        <div class="thesis-row"><span class="k">Commodity</span><span class="v">Reading balances, drawing a dashboard, alerting</span></div>
-        <div class="thesis-row hi"><span class="k">The moat</span><span class="v">Executing capital safely, within boundaries, on-chain</span></div>
+        <div class="thesis-row"><span class="k">Commodity</span><span class="v">Interpreting a request, drafting a plan</span></div>
+        <div class="thesis-row"><span class="k">Commodity</span><span class="v">Finding a route, estimating a price</span></div>
+        <div class="thesis-row hi"><span class="k">The moat</span><span class="v">Validating, proving, and enforcing the boundary on-chain</span></div>
       </div>
     </div>
   </section>
@@ -662,16 +686,19 @@ body{transition:background-color .45s,color .45s}
   <section class="section reveal" id="product">
     <div class="sec-head">
       <span class="kicker">The execution path</span>
-      <h2 class="sec-title">One signed intent. Six <em>deterministic</em> stages.</h2>
-      <p class="sec-lede">Every action flows through the same path the object above just walked. Nothing skips a stage; a failed constraint stops the intent before it ever touches the chain.</p>
+      <h2 class="sec-title">One request. Nine <em>enforced</em> checkpoints.</h2>
+      <p class="sec-lede">However the plan is proposed — by you or by an agent acting for you — it flows through the same path the object above just walked. Nothing skips a checkpoint; a failed constraint stops it before it ever touches the chain.</p>
     </div>
     <div class="steps">
-      <div class="step"><span class="n mono">01</span><h3 class="t"><span class="em">Intent</span><span class="tag">signed</span></h3><p class="c">You express what you want and the boundaries it must respect. Mandate hashes the intent and your wallet signs it — an authorization, not a transfer.</p><span class="m">EIP-712 · off-chain</span></div>
-      <div class="step"><span class="n mono">02</span><h3 class="t"><span class="em">Simulate</span><span class="tag">forked state</span></h3><p class="c">The intent is replayed against forked mainnet state across every candidate path. Outcomes, fees, and price impact are computed before a single wei moves.</p><span class="m">~1,200 paths · 240ms</span></div>
-      <div class="step"><span class="n mono">03</span><h3 class="t"><span class="em">Verify</span><span class="tag">constraints</span></h3><p class="c">Each simulated path is checked against your mandate — slippage caps, venue allowlists, position limits, exposure. Anything outside the boundary is rejected here.</p><span class="m">deterministic · pass/fail</span></div>
-      <div class="step"><span class="n mono">04</span><h3 class="t"><span class="em">Route</span><span class="tag">MEV-protected</span></h3><p class="c">The best valid path is split across venues and submitted through private orderflow, so the execution can't be sandwiched or front-run.</p><span class="m">private relay · no mempool</span></div>
-      <div class="step"><span class="n mono">05</span><h3 class="t"><span class="em">Settle</span><span class="tag">on-chain</span></h3><p class="c">The routed bundle lands atomically. Partial fills are impossible — the whole intent settles inside its constraints or none of it does.</p><span class="m">atomic bundle · 1 block</span></div>
-      <div class="step"><span class="n mono">06</span><h3 class="t"><span class="em">Verify receipt</span><span class="tag">proven</span></h3><p class="c">The realized outcome is checked against the simulation and signed into a receipt you can verify independently. Proof, not a promise.</p><span class="m">signed · verifiable</span></div>
+      <div class="step"><span class="n mono">01</span><h3 class="t"><span class="em">Describe</span><span class="tag">plain language</span></h3><p class="c">You say what you want — "rebalance my portfolio to 40/30/30" — no forms, no code.</p><span class="m">natural language</span></div>
+      <div class="step"><span class="n mono">02</span><h3 class="t"><span class="em">Interpret</span><span class="tag">AI agent</span></h3><p class="c">An agent — Mandate's or your own — parses the request into a structured plan: target allocation, constraints, urgency. This step is a commodity; any agent can do it.</p><span class="m">agent-agnostic</span></div>
+      <div class="step"><span class="n mono">03</span><h3 class="t"><span class="em">Validate</span><span class="tag">policy engine</span></h3><p class="c">Before anything is costed, the plan is checked against your mandate — slippage caps, venue allowlists, position limits, exposure. Anything outside the boundary is rejected here, not after.</p><span class="m">deterministic · pass/fail</span></div>
+      <div class="step"><span class="n mono">04</span><h3 class="t"><span class="em">Route</span><span class="tag">solver</span></h3><p class="c">A solver searches every path that satisfies your boundaries and picks the optimal one — best price, lowest impact, cheapest gas.</p><span class="m">solver · optimal path</span></div>
+      <div class="step"><span class="n mono">05</span><h3 class="t"><span class="em">Simulate</span><span class="tag">forked state</span></h3><p class="c">The chosen route is replayed against forked mainnet state. Outcomes, fees, and price impact are proven before a single wei moves.</p><span class="m">~1,200 paths · 240ms</span></div>
+      <div class="step"><span class="n mono">06</span><h3 class="t"><span class="em">Sign</span><span class="tag">your review</span></h3><p class="c">You see the exact proven outcome, not a promise, and sign a scoped authorization. Nothing executes without this — the agent can propose, only you can authorize.</p><span class="m">EIP-712 · off-chain</span></div>
+      <div class="step"><span class="n mono">07</span><h3 class="t"><span class="em">Relay</span><span class="tag">MEV-protected</span></h3><p class="c">The signed order is submitted through private orderflow, so it can't be sandwiched or front-run.</p><span class="m">private relay · no mempool</span></div>
+      <div class="step"><span class="n mono">08</span><h3 class="t"><span class="em">Settle</span><span class="tag">on-chain</span></h3><p class="c">Mandate enforces exactly the signed authorization — nothing more. The bundle lands atomically; partial fills are impossible.</p><span class="m">atomic bundle · 1 block</span></div>
+      <div class="step"><span class="n mono">09</span><h3 class="t"><span class="em">Receipt</span><span class="tag">proven</span></h3><p class="c">The realized outcome is checked against the simulation and signed into a receipt you can verify independently. Proof, not a promise.</p><span class="m">signed · verifiable</span></div>
     </div>
   </section>
 </div>
@@ -684,7 +711,7 @@ body{transition:background-color .45s,color .45s}
     <div class="sec-head">
       <span class="kicker">Try it</span>
       <h2 class="sec-title">Compose an intent. Watch it <em>execute</em>.</h2>
-      <p class="sec-lede">Set a target, define your boundaries, and run it. Mandate simulates, verifies every constraint, routes, settles, and returns a signed receipt — the same six stages, on demand.</p>
+      <p class="sec-lede">Set a target, define your boundaries, and run it. An agent drafts the plan, Mandate validates, routes, simulates, and — only once you sign — settles and returns a signed receipt. The same nine checkpoints, on demand.</p>
     </div>
 
     <div class="sim">
@@ -721,7 +748,7 @@ body{transition:background-color .45s,color .45s}
           <div class="constraint">Max single trade <span>$2,000,000</span></div>
           <div class="constraint">Custody <span>Self · keys in wallet</span></div>
         </div>
-        <button type="button" class="sim-run-btn" id="run">Simulate &amp; route <span class="k">↵ signs intent</span></button>
+        <button type="button" class="sim-run-btn" id="run">Simulate &amp; route <span class="k">↵ runs the full pipeline</span></button>
       </div>
 
       <div class="sim-run" id="sim-run">
@@ -731,12 +758,15 @@ body{transition:background-color .45s,color .45s}
           <span>No funds move. Simulation runs against forked state.</span>
         </div>
         <div class="pipe" id="pipe" style="display:none">
-          <div class="pstep" data-s="0"><div class="marker">01</div><div><div class="lbl">Intent</div><div class="name">Signed &amp; hashed</div><div class="det"></div></div><div class="num"></div></div>
-          <div class="pstep" data-s="1"><div class="marker">02</div><div><div class="lbl">Simulate</div><div class="name">Forked-state replay</div><div class="det"></div></div><div class="num"></div></div>
-          <div class="pstep" data-s="2"><div class="marker">03</div><div><div class="lbl">Verify</div><div class="name">Constraint check</div><div class="det"></div></div><div class="num"></div></div>
-          <div class="pstep" data-s="3"><div class="marker">04</div><div><div class="lbl">Route</div><div class="name">MEV-protected split</div><div class="det"></div></div><div class="num"></div></div>
-          <div class="pstep" data-s="4"><div class="marker">05</div><div><div class="lbl">Settle</div><div class="name">Atomic bundle</div><div class="det"></div></div><div class="num"></div></div>
-          <div class="pstep" data-s="5"><div class="marker">06</div><div><div class="lbl">Receipt</div><div class="name">Verified outcome</div><div class="det"></div></div><div class="num"></div></div>
+          <div class="pstep" data-s="0"><div class="marker">01</div><div><div class="lbl">Intent</div><div class="name">Composed</div><div class="det"></div></div><div class="num"></div></div>
+          <div class="pstep" data-s="1"><div class="marker">02</div><div><div class="lbl">Interpret</div><div class="name">Agent drafts plan</div><div class="det"></div></div><div class="num"></div></div>
+          <div class="pstep" data-s="2"><div class="marker">03</div><div><div class="lbl">Validate</div><div class="name">Policy constraint check</div><div class="det"></div></div><div class="num"></div></div>
+          <div class="pstep" data-s="3"><div class="marker">04</div><div><div class="lbl">Route</div><div class="name">Solver finds path</div><div class="det"></div></div><div class="num"></div></div>
+          <div class="pstep" data-s="4"><div class="marker">05</div><div><div class="lbl">Simulate</div><div class="name">Forked-state replay</div><div class="det"></div></div><div class="num"></div></div>
+          <div class="pstep" data-s="5"><div class="marker">06</div><div><div class="lbl">Sign</div><div class="name">Signed &amp; hashed</div><div class="det"></div></div><div class="num"></div></div>
+          <div class="pstep" data-s="6"><div class="marker">07</div><div><div class="lbl">Relay</div><div class="name">MEV-protected split</div><div class="det"></div></div><div class="num"></div></div>
+          <div class="pstep" data-s="7"><div class="marker">08</div><div><div class="lbl">Settle</div><div class="name">Atomic bundle</div><div class="det"></div></div><div class="num"></div></div>
+          <div class="pstep" data-s="8"><div class="marker">09</div><div><div class="lbl">Receipt</div><div class="name">Verified outcome</div><div class="det"></div></div><div class="num"></div></div>
           <div class="receipt" id="receipt">
             <div class="rh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>Settled · receipt signed</div>
             <div class="receipt-grid">
@@ -863,16 +893,17 @@ body{transition:background-color .45s,color .45s}
   els.forEach(el=>io.observe(el));
 })();
 
-/* ═══ PINNED SCROLL HERO — object morphs through 6 states ═══ */
+/* ═══ PINNED SCROLL HERO — object morphs through 9 states ═══ */
 (()=>{
   const scroll=document.getElementById('hero'),obj=document.getElementById('obj'),
     inner=document.getElementById('stage-inner'),rail=document.getElementById('rail'),
     tag=document.getElementById('obj-tag'),hsIdx=document.getElementById('hs-idx'),
     hsName=document.getElementById('hs-name'),hsDet=document.getElementById('hs-det');
   if(!scroll||!obj)return;
-  const TAGS=['INTENT','SIMULATE','VERIFY','ROUTE','SETTLE','RECEIPT'];
-  const NAMES=['Intent signed','Simulating paths','Constraints verified','Routing · MEV-safe','Settling on-chain','Receipt proven'];
-  const DETS=['— authorized, off-chain','— 1,284 paths · 240ms','— 0.08% ≤ 0.30% cap','— private relay, no mempool','— block 21,384,921','— verified & signed'];
+  const STAGE_COUNT=9;
+  const TAGS=['INTENT','AGENT','POLICY','SOLVER','SIMULATE','SIGNED','RELAY','SETTLE','RECEIPT'];
+  const NAMES=['Intent described','Agent interpreting','Policy validating','Solver routing','Simulating outcome','Reviewed & signed','Relaying privately','Settling on-chain','Receipt proven'];
+  const DETS=['— "Rebalance ETH / BTC / USDC"','— plan drafted · 3 steps','— within 0.30% cap','— optimal path found','— 1,284 paths · 240ms','— EIP-712 signed ✓','— private relay, no mempool','— block 21,384,921','— verified & signed'];
   const chips=[...document.querySelectorAll('.chip-f[data-stage]')];
   const rails=[...rail.querySelectorAll('.rail-step')];
   const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
@@ -892,7 +923,7 @@ body{transition:background-color .45s,color .45s}
     const r=scroll.getBoundingClientRect();
     const total=scroll.offsetHeight-window.innerHeight;
     const p=clamp((-r.top)/(total||1),0,1);pp=p;
-    const s=clamp(Math.floor(p*6),0,5);
+    const s=clamp(Math.floor(p*STAGE_COUNT),0,STAGE_COUNT-1);
     setStage(s);
     // subtle scroll-driven rotation + sheen
     py=(p-0.5)*-6; // rotateX
@@ -988,7 +1019,7 @@ body{transition:background-color .45s,color .45s}
 (()=>{
   if(matchMedia('(max-width:820px)').matches)return;
   const m=document.createElement('div');m.className='meniscus';
-  m.innerHTML='<div class="mfill"></div><div class="mtip"></div>'+'<div class="md"></div>'.repeat(6);
+  m.innerHTML='<div class="mfill"></div><div class="mtip"></div>'+'<div class="md"></div>'.repeat(9);
   document.body.appendChild(m);
   const fill=m.querySelector('.mfill'),tip=m.querySelector('.mtip'),dots=[...m.querySelectorAll('.md')];
   const hero=document.getElementById('hero');
@@ -996,7 +1027,7 @@ body{transition:background-color .45s,color .45s}
   function layout(){mh=m.clientHeight;
     const total=Math.max(document.documentElement.scrollHeight-innerHeight,1);
     dotP=dots.map((d,i)=>{
-      const y=hero?hero.offsetTop+((i+0.5)/6)*(hero.offsetHeight-innerHeight):0;
+      const y=hero?hero.offsetTop+((i+0.5)/9)*(hero.offsetHeight-innerHeight):0;
       const f=Math.min(Math.max(y/total,0),1);d.style.top=(f*mh-2)+'px';return f;});}
   function upd(){raf=0;
     const total=Math.max(document.documentElement.scrollHeight-innerHeight,1);
@@ -1037,20 +1068,26 @@ body{transition:background-color .45s,color .45s}
     const action=dseg.querySelector('[aria-pressed="true"]').dataset.v;
     const paths=Math.round(rnd(840,1600)),slip=rnd(0.03,0.14),gas=rnd(0.9,2.4);
     const set=(i,det,num)=>{const s=steps[i];s.querySelector('.det').textContent=det;s.querySelector('.num').textContent=num||'';};
-    steps[0].classList.add('on');await wait(420);
-    set(0,'EIP-712 · '+action.toLowerCase()+' authorized','0x'+hex(4)+'…'+hex(4));steps[0].classList.add('done');
-    steps[1].classList.add('on');await wait(140);
-    for(let k=0;k<5;k++){set(1,'replaying forked state · '+Math.round(paths*(k+1)/5)+' paths',(240+k*4)+'ms');await wait(120);}
-    set(1,paths+' paths simulated',(rnd(220,260)|0)+'ms');steps[1].classList.add('done');
-    steps[2].classList.add('on');await wait(360);
+    steps[0].classList.add('on');await wait(280);
+    set(0,action+' · target allocation set','composed');steps[0].classList.add('done');
+    steps[1].classList.add('on');await wait(360);
+    set(1,'plan drafted · 3 legs','agent');steps[1].classList.add('done');
+    steps[2].classList.add('on');await wait(320);
     set(2,'slippage '+slip.toFixed(2)+'% ≤ 0.30% · venues ✓ · caps ✓','pass');steps[2].classList.add('done');
-    steps[3].classList.add('on');await wait(240);
-    set(3,'split across '+venueList+' · private relay','MEV ✓');await wait(360);steps[3].classList.add('done');
-    steps[4].classList.add('on');await wait(300);
+    steps[3].classList.add('on');await wait(300);
+    set(3,'optimal path across '+venueList,'solver');steps[3].classList.add('done');
+    steps[4].classList.add('on');await wait(140);
+    for(let k=0;k<5;k++){set(4,'replaying forked state · '+Math.round(paths*(k+1)/5)+' paths',(240+k*4)+'ms');await wait(120);}
+    set(4,paths+' paths simulated',(rnd(220,260)|0)+'ms');steps[4].classList.add('done');
+    steps[5].classList.add('on');await wait(420);
+    set(5,'EIP-712 · '+action.toLowerCase()+' authorized','0x'+hex(4)+'…'+hex(4));steps[5].classList.add('done');
+    steps[6].classList.add('on');await wait(240);
+    set(6,'split across '+venueList+' · private relay','MEV ✓');await wait(360);steps[6].classList.add('done');
+    steps[7].classList.add('on');await wait(300);
     const blk=21384902+Math.floor(rnd(30,400));
-    set(4,'atomic bundle landed · block '+blk.toLocaleString(),'1 blk');await wait(520);steps[4].classList.add('done');
-    steps[5].classList.add('on');await wait(340);
-    set(5,'realized vs simulated: within tolerance','signed');steps[5].classList.add('done');
+    set(7,'atomic bundle landed · block '+blk.toLocaleString(),'1 blk');await wait(520);steps[7].classList.add('done');
+    steps[8].classList.add('on');await wait(340);
+    set(8,'realized vs simulated: within tolerance','signed');steps[8].classList.add('done');
     document.getElementById('r-tx').textContent='0x'+hex(8)+'…'+hex(6);
     document.getElementById('r-block').textContent=blk.toLocaleString();
     document.getElementById('r-slip').textContent=slip.toFixed(3)+'% (sim '+(slip+rnd(-0.01,0.01)).toFixed(3)+'%)';
