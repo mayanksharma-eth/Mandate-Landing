@@ -4,6 +4,7 @@ out
 .DS_Store
 *.log
 *.tsbuildinfo
+.env.local
 
 # Local design and development tooling
 .claude/
