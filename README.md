@@ -1,4 +1,4 @@
-# Mandate Landing Page
+# Mandate.fund 
 
 Landing page for **Mandate**, the non-custodial execution layer for on-chain capital.
 
